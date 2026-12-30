@@ -1,6 +1,8 @@
 # 👋 Hi, I’m @realvorl or simply Veo  
 
-[![boo scarry stuff](./badges/boo.svg)](https://www.stingrai.io/blog/ai-attributed-cve-tracker-2026-verified-credits#the-2026-ai-attributed-cve-tracker)   
+[![boo scarry stuff](./badges/boo.svg)](https://www.stingrai.io/blog/ai-attributed-cve-tracker-2026-verified-credits#the-2026-ai-attributed-cve-tracker)
+[![yay happy stuff](./badges/be-happy.svg)](https://www.youtube.com/@Good__News)   
+
 
 ## 👀 I’m interested in 
   - environmental protection
