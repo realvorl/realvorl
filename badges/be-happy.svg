@@ -1,0 +1,6 @@
+<svg height="25" width="139" xmlns="http://www.w3.org/2000/svg">
+  <rect width="30" height="25" fill="#bd0000" />
+  <rect x="30" width="109" height="25" fill="#1b6600" />
+  <text text-anchor="middle" font-weight="bold" font-size="18" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" fill="#ffffff" x="15" y="50%" dy=".35em">🎅</text>
+  <text text-anchor="middle" font-size="18" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" fill="#ffffff" x="85" y="50%" dy=".35em">BE HAPPY!</text>
+</svg>
